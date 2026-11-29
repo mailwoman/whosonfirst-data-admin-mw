@@ -9,6 +9,19 @@
     "geom:bbox":"33.47653,-13.08761,33.47653,-13.08761",
     "geom:latitude":-13.08761,
     "geom:longitude":33.47653,
+    "gn:admin1_code":"C",
+    "gn:admin2_code":"09",
+    "gn:asciiname":"Kawiza",
+    "gn:country_code":"MW",
+    "gn:dem":1086,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12183217,
+    "gn:latitude":-13.08761,
+    "gn:longitude":33.47653,
+    "gn:modification_date":"2020-09-15",
+    "gn:name":"Kawiza",
+    "gn:timezone":"Africa/Blantyre",
     "iso:country":"MW",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 890438063 (Kasungu), the record that holds the GeoNames id of the division GeoNames files this place under. No boundary of the repository contains the point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12183217: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12183217"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +71,7 @@
         }
     ],
     "wof:id":9895091838,
-    "wof:lastmodified":1795746149,
+    "wof:lastmodified":1795932931,
     "wof:name":"Kawiza",
     "wof:parent_id":890438063,
     "wof:placetype":"locality",

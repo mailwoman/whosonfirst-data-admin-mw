@@ -9,6 +9,19 @@
     "geom:bbox":"33.77932,-11.19266,33.77932,-11.19266",
     "geom:latitude":-11.19266,
     "geom:longitude":33.77932,
+    "gn:admin1_code":"N",
+    "gn:admin2_code":"15",
+    "gn:asciiname":"Jandalara",
+    "gn:country_code":"MW",
+    "gn:dem":1280,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12177542,
+    "gn:latitude":-11.19266,
+    "gn:longitude":33.77932,
+    "gn:modification_date":"2020-08-15",
+    "gn:name":"Jandalara",
+    "gn:timezone":"Africa/Blantyre",
     "iso:country":"MW",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 890438051 (Mzimba), the record that holds the GeoNames id of the division GeoNames files this place under. No boundary of the repository contains the point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12177542: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12177542"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +71,7 @@
         }
     ],
     "wof:id":9895090696,
-    "wof:lastmodified":1795746149,
+    "wof:lastmodified":1795932931,
     "wof:name":"Jandalara",
     "wof:parent_id":890438051,
     "wof:placetype":"locality",

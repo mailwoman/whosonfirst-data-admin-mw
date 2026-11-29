@@ -9,6 +9,19 @@
     "geom:bbox":"33.69633,-9.62085,33.69633,-9.62085",
     "geom:latitude":-9.62085,
     "geom:longitude":33.69633,
+    "gn:admin1_code":"N",
+    "gn:admin2_code":"08",
+    "gn:asciiname":"Nalupanga",
+    "gn:country_code":"MW",
+    "gn:dem":526,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12170000,
+    "gn:latitude":-9.62085,
+    "gn:longitude":33.69633,
+    "gn:modification_date":"2020-06-14",
+    "gn:name":"Nalupanga",
+    "gn:timezone":"Africa/Blantyre",
     "iso:country":"MW",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 1108784757 (Karonga), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12170000: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12170000"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +71,7 @@
         }
     ],
     "wof:id":9895049040,
-    "wof:lastmodified":1795735047,
+    "wof:lastmodified":1795932931,
     "wof:name":"Nalupanga",
     "wof:parent_id":1108784757,
     "wof:placetype":"locality",

@@ -9,6 +9,19 @@
     "geom:bbox":"34.05993,-10.32162,34.05993,-10.32162",
     "geom:latitude":-10.32162,
     "geom:longitude":34.05993,
+    "gn:admin1_code":"N",
+    "gn:admin2_code":"08",
+    "gn:asciiname":"Mziwa",
+    "gn:country_code":"MW",
+    "gn:dem":550,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12182231,
+    "gn:latitude":-10.32162,
+    "gn:longitude":34.05993,
+    "gn:modification_date":"2020-09-15",
+    "gn:name":"Mziwa",
+    "gn:timezone":"Africa/Blantyre",
     "iso:country":"MW",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 1108784757 (Karonga), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12182231: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12182231"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +71,7 @@
         }
     ],
     "wof:id":9895049253,
-    "wof:lastmodified":1795735047,
+    "wof:lastmodified":1795932931,
     "wof:name":"Mziwa",
     "wof:parent_id":1108784757,
     "wof:placetype":"locality",

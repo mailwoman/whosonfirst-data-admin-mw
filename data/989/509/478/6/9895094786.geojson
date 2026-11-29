@@ -9,6 +9,19 @@
     "geom:bbox":"33.97523,-13.91634,33.97523,-13.91634",
     "geom:latitude":-13.91634,
     "geom:longitude":33.97523,
+    "gn:admin1_code":"C",
+    "gn:admin2_code":"11",
+    "gn:asciiname":"Kankudzule",
+    "gn:country_code":"MW",
+    "gn:dem":975,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12185666,
+    "gn:latitude":-13.91634,
+    "gn:longitude":33.97523,
+    "gn:modification_date":"2020-09-16",
+    "gn:name":"Kankudzule",
+    "gn:timezone":"Africa/Blantyre",
     "iso:country":"MW",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 9895094112 (Lilongwe), the record that holds the GeoNames id of the division GeoNames files this place under. No boundary of the repository contains the point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12185666: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12185666"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895094786,
-    "wof:lastmodified":1795799902,
+    "wof:lastmodified":1795932931,
     "wof:name":"Kankudzule",
     "wof:parent_id":9895094112,
     "wof:placetype":"locality",

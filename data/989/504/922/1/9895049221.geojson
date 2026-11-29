@@ -9,6 +9,19 @@
     "geom:bbox":"33.98593,-11.38984,33.98593,-11.38984",
     "geom:latitude":-11.38984,
     "geom:longitude":33.98593,
+    "gn:admin1_code":"N",
+    "gn:admin2_code":"15",
+    "gn:asciiname":"Nkhorongo",
+    "gn:country_code":"MW",
+    "gn:dem":1363,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12177771,
+    "gn:latitude":-11.38984,
+    "gn:longitude":33.98593,
+    "gn:modification_date":"2020-08-15",
+    "gn:name":"Nkhorongo",
+    "gn:timezone":"Africa/Blantyre",
     "iso:country":"MW",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 1108784759 (Mzuzu City), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12177771: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12177771"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +71,7 @@
         }
     ],
     "wof:id":9895049221,
-    "wof:lastmodified":1795735047,
+    "wof:lastmodified":1795932931,
     "wof:name":"Nkhorongo",
     "wof:parent_id":1108784759,
     "wof:placetype":"locality",

@@ -9,6 +9,19 @@
     "geom:bbox":"33.4491,-14.0257,33.4491,-14.0257",
     "geom:latitude":-14.0257,
     "geom:longitude":33.4491,
+    "gn:admin1_code":"C",
+    "gn:admin2_code":"11",
+    "gn:asciiname":"Kachiswe",
+    "gn:country_code":"MW",
+    "gn:dem":1231,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12181886,
+    "gn:latitude":-14.0257,
+    "gn:longitude":33.4491,
+    "gn:modification_date":"2020-08-26",
+    "gn:name":"Kachiswe",
+    "gn:timezone":"Africa/Blantyre",
     "iso:country":"MW",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 9895094112 (Lilongwe), the record that holds the GeoNames id of the division GeoNames files this place under. No boundary of the repository contains the point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12181886: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12181886"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895094424,
-    "wof:lastmodified":1795799902,
+    "wof:lastmodified":1795932931,
     "wof:name":"Kachiswe",
     "wof:parent_id":9895094112,
     "wof:placetype":"locality",

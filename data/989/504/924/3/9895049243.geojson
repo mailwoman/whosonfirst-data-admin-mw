@@ -9,6 +9,19 @@
     "geom:bbox":"34.03106,-10.19069,34.03106,-10.19069",
     "geom:latitude":-10.19069,
     "geom:longitude":34.03106,
+    "gn:admin1_code":"N",
+    "gn:admin2_code":"08",
+    "gn:asciiname":"Wells Mwambelo",
+    "gn:country_code":"MW",
+    "gn:dem":508,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12182212,
+    "gn:latitude":-10.19069,
+    "gn:longitude":34.03106,
+    "gn:modification_date":"2020-09-15",
+    "gn:name":"Wells Mwambelo",
+    "gn:timezone":"Africa/Blantyre",
     "iso:country":"MW",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 1108784757 (Karonga), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12182212: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12182212"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +71,7 @@
         }
     ],
     "wof:id":9895049243,
-    "wof:lastmodified":1795735047,
+    "wof:lastmodified":1795932931,
     "wof:name":"Wells Mwambelo",
     "wof:parent_id":1108784757,
     "wof:placetype":"locality",

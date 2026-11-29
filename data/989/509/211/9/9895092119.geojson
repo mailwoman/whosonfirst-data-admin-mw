@@ -9,6 +9,19 @@
     "geom:bbox":"33.91589,-13.45879,33.91589,-13.45879",
     "geom:latitude":-13.45879,
     "geom:longitude":33.91589,
+    "gn:admin1_code":"C",
+    "gn:admin2_code":"20",
+    "gn:asciiname":"Loleni",
+    "gn:country_code":"MW",
+    "gn:dem":1509,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12183625,
+    "gn:latitude":-13.45879,
+    "gn:longitude":33.91589,
+    "gn:modification_date":"2020-09-15",
+    "gn:name":"Loleni",
+    "gn:timezone":"Africa/Blantyre",
     "iso:country":"MW",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 890430565 (Ntchisi), the record that holds the GeoNames id of the division GeoNames files this place under. No boundary of the repository contains the point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12183625: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12183625"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +71,7 @@
         }
     ],
     "wof:id":9895092119,
-    "wof:lastmodified":1795746149,
+    "wof:lastmodified":1795932931,
     "wof:name":"Loleni",
     "wof:parent_id":890430565,
     "wof:placetype":"locality",

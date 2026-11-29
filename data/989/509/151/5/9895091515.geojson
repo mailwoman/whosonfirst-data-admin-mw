@@ -9,6 +9,19 @@
     "geom:bbox":"33.79945,-12.25296,33.79945,-12.25296",
     "geom:latitude":-12.25296,
     "geom:longitude":33.79945,
+    "gn:admin1_code":"C",
+    "gn:admin2_code":"18",
+    "gn:asciiname":"Tambala",
+    "gn:country_code":"MW",
+    "gn:dem":1429,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12182763,
+    "gn:latitude":-12.25296,
+    "gn:longitude":33.79945,
+    "gn:modification_date":"2020-09-15",
+    "gn:name":"Tambala",
+    "gn:timezone":"Africa/Blantyre",
     "iso:country":"MW",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 890430569 (Nkhotakota), the record that holds the GeoNames id of the division GeoNames files this place under. No boundary of the repository contains the point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12182763: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12182763"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +71,7 @@
         }
     ],
     "wof:id":9895091515,
-    "wof:lastmodified":1795746149,
+    "wof:lastmodified":1795932931,
     "wof:name":"Tambala",
     "wof:parent_id":890430569,
     "wof:placetype":"locality",

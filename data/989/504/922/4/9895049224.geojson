@@ -9,6 +9,19 @@
     "geom:bbox":"33.98484,-11.40562,33.98484,-11.40562",
     "geom:latitude":-11.40562,
     "geom:longitude":33.98484,
+    "gn:admin1_code":"N",
+    "gn:admin2_code":"15",
+    "gn:asciiname":"Lupaso",
+    "gn:country_code":"MW",
+    "gn:dem":1318,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12177775,
+    "gn:latitude":-11.40562,
+    "gn:longitude":33.98484,
+    "gn:modification_date":"2020-08-15",
+    "gn:name":"Lupaso",
+    "gn:timezone":"Africa/Blantyre",
     "iso:country":"MW",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 1108784759 (Mzuzu City), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12177775: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12177775"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +71,7 @@
         }
     ],
     "wof:id":9895049224,
-    "wof:lastmodified":1795735047,
+    "wof:lastmodified":1795932931,
     "wof:name":"Lupaso",
     "wof:parent_id":1108784759,
     "wof:placetype":"locality",

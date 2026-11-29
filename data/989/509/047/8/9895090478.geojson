@@ -9,6 +9,19 @@
     "geom:bbox":"35.13308,-14.30515,35.13308,-14.30515",
     "geom:latitude":-14.30515,
     "geom:longitude":35.13308,
+    "gn:admin1_code":"S",
+    "gn:admin2_code":"12",
+    "gn:asciiname":"Club Makokola",
+    "gn:country_code":"MW",
+    "gn:dem":485,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPLL",
+    "gn:geonameid":10302161,
+    "gn:latitude":-14.30515,
+    "gn:longitude":35.13308,
+    "gn:modification_date":"2018-02-27",
+    "gn:name":"Club Makokola",
+    "gn:timezone":"Africa/Blantyre",
     "iso:country":"MW",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 890438059 (Mangochi), the record that holds the GeoNames id of the division GeoNames files this place under. No boundary of the repository contains the point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 10302161: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/10302161"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +71,7 @@
         }
     ],
     "wof:id":9895090478,
-    "wof:lastmodified":1795746149,
+    "wof:lastmodified":1795932931,
     "wof:name":"Club Makokola",
     "wof:parent_id":890438059,
     "wof:placetype":"locality",

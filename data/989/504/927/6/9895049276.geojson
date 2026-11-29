@@ -9,6 +9,19 @@
     "geom:bbox":"34.21582,-10.42308,34.21582,-10.42308",
     "geom:latitude":-10.42308,
     "geom:longitude":34.21582,
+    "gn:admin1_code":"N",
+    "gn:admin2_code":"08",
+    "gn:asciiname":"Mwaungulu",
+    "gn:country_code":"MW",
+    "gn:dem":571,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12182267,
+    "gn:latitude":-10.42308,
+    "gn:longitude":34.21582,
+    "gn:modification_date":"2020-09-15",
+    "gn:name":"Mwaungulu",
+    "gn:timezone":"Africa/Blantyre",
     "iso:country":"MW",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 1108784757 (Karonga), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12182267: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12182267"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +71,7 @@
         }
     ],
     "wof:id":9895049276,
-    "wof:lastmodified":1795735047,
+    "wof:lastmodified":1795932931,
     "wof:name":"Mwaungulu",
     "wof:parent_id":1108784757,
     "wof:placetype":"locality",

@@ -9,6 +9,19 @@
     "geom:bbox":"34.30982,-11.71036,34.30982,-11.71036",
     "geom:latitude":-11.71036,
     "geom:longitude":34.30982,
+    "gn:admin1_code":"N",
+    "gn:admin2_code":"17",
+    "gn:asciiname":"Kandulu",
+    "gn:country_code":"MW",
+    "gn:dem":472,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13448613,
+    "gn:latitude":-11.71036,
+    "gn:longitude":34.30982,
+    "gn:modification_date":"2025-07-19",
+    "gn:name":"Kandulu",
+    "gn:timezone":"Africa/Blantyre",
     "iso:country":"MW",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 890438045 (Nkhata Bay), the record that holds the GeoNames id of the division GeoNames files this place under. No boundary of the repository contains the point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13448613: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13448613"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +71,7 @@
         }
     ],
     "wof:id":9895092402,
-    "wof:lastmodified":1795746149,
+    "wof:lastmodified":1795932931,
     "wof:name":"Kandulu",
     "wof:parent_id":890438045,
     "wof:placetype":"locality",

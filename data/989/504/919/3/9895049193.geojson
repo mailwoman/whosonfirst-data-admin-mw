@@ -9,6 +9,19 @@
     "geom:bbox":"33.67853,-10.04926,33.67853,-10.04926",
     "geom:latitude":-10.04926,
     "geom:longitude":33.67853,
+    "gn:admin1_code":"N",
+    "gn:admin2_code":"08",
+    "gn:asciiname":"Juma Kaila",
+    "gn:country_code":"MW",
+    "gn:dem":1109,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12170362,
+    "gn:latitude":-10.04926,
+    "gn:longitude":33.67853,
+    "gn:modification_date":"2020-06-14",
+    "gn:name":"Juma Kaila",
+    "gn:timezone":"Africa/Blantyre",
     "iso:country":"MW",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 1108784757 (Karonga), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12170362: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12170362"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +71,7 @@
         }
     ],
     "wof:id":9895049193,
-    "wof:lastmodified":1795735047,
+    "wof:lastmodified":1795932931,
     "wof:name":"Juma Kaila",
     "wof:parent_id":1108784757,
     "wof:placetype":"locality",

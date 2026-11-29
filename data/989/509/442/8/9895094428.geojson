@@ -9,6 +9,19 @@
     "geom:bbox":"33.38545,-14.02286,33.38545,-14.02286",
     "geom:latitude":-14.02286,
     "geom:longitude":33.38545,
+    "gn:admin1_code":"C",
+    "gn:admin2_code":"11",
+    "gn:asciiname":"Dzuluwanda",
+    "gn:country_code":"MW",
+    "gn:dem":1155,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12181915,
+    "gn:latitude":-14.02286,
+    "gn:longitude":33.38545,
+    "gn:modification_date":"2020-08-27",
+    "gn:name":"Dzuluwanda",
+    "gn:timezone":"Africa/Blantyre",
     "iso:country":"MW",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 9895094112 (Lilongwe), the record that holds the GeoNames id of the division GeoNames files this place under. No boundary of the repository contains the point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12181915: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12181915"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895094428,
-    "wof:lastmodified":1795799902,
+    "wof:lastmodified":1795932931,
     "wof:name":"Dzuluwanda",
     "wof:parent_id":9895094112,
     "wof:placetype":"locality",

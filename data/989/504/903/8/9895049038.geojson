@@ -9,6 +9,19 @@
     "geom:bbox":"33.65658,-9.62525,33.65658,-9.62525",
     "geom:latitude":-9.62525,
     "geom:longitude":33.65658,
+    "gn:admin1_code":"N",
+    "gn:admin2_code":"08",
+    "gn:asciiname":"Angetile Mughona",
+    "gn:country_code":"MW",
+    "gn:dem":812,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12169998,
+    "gn:latitude":-9.62525,
+    "gn:longitude":33.65658,
+    "gn:modification_date":"2020-06-14",
+    "gn:name":"Angetile Mughona",
+    "gn:timezone":"Africa/Blantyre",
     "iso:country":"MW",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 1108784757 (Karonga), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12169998: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12169998"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +71,7 @@
         }
     ],
     "wof:id":9895049038,
-    "wof:lastmodified":1795735047,
+    "wof:lastmodified":1795932931,
     "wof:name":"Angetile Mughona",
     "wof:parent_id":1108784757,
     "wof:placetype":"locality",

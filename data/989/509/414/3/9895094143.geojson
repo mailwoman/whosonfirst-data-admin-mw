@@ -9,6 +9,19 @@
     "geom:bbox":"33.28469,-9.63297,33.28469,-9.63297",
     "geom:latitude":-9.63297,
     "geom:longitude":33.28469,
+    "gn:admin1_code":"N",
+    "gn:admin2_code":"04",
+    "gn:asciiname":"Matayi Nyondo",
+    "gn:country_code":"MW",
+    "gn:dem":1293,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11775690,
+    "gn:latitude":-9.63297,
+    "gn:longitude":33.28469,
+    "gn:modification_date":"2017-11-10",
+    "gn:name":"Matayi Nyondo",
+    "gn:timezone":"Africa/Blantyre",
     "iso:country":"MW",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 9895094110 (Chitipa), the record that holds the GeoNames id of the division GeoNames files this place under. No boundary of the repository contains the point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11775690: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11775690"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895094143,
-    "wof:lastmodified":1795799902,
+    "wof:lastmodified":1795932931,
     "wof:name":"Matayi Nyondo",
     "wof:parent_id":9895094110,
     "wof:placetype":"locality",

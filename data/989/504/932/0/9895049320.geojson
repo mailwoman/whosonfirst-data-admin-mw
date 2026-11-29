@@ -9,6 +9,19 @@
     "geom:bbox":"33.76068,-13.93328,33.76068,-13.93328",
     "geom:latitude":-13.93328,
     "geom:longitude":33.76068,
+    "gn:admin1_code":"C",
+    "gn:admin2_code":"11",
+    "gn:asciiname":"Mtalanje",
+    "gn:country_code":"MW",
+    "gn:dem":1072,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12185557,
+    "gn:latitude":-13.93328,
+    "gn:longitude":33.76068,
+    "gn:modification_date":"2020-09-16",
+    "gn:name":"Mtalanje",
+    "gn:timezone":"Africa/Blantyre",
     "iso:country":"MW",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 1108784755 (Lilongwe City), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12185557: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12185557"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +71,7 @@
         }
     ],
     "wof:id":9895049320,
-    "wof:lastmodified":1795735047,
+    "wof:lastmodified":1795932931,
     "wof:name":"Mtalanje",
     "wof:parent_id":1108784755,
     "wof:placetype":"locality",

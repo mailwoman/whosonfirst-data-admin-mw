@@ -9,6 +9,19 @@
     "geom:bbox":"33.12524,-13.89626,33.12524,-13.89626",
     "geom:latitude":-13.89626,
     "geom:longitude":33.12524,
+    "gn:admin1_code":"C",
+    "gn:admin2_code":"13",
+    "gn:asciiname":"Mwandawala",
+    "gn:country_code":"MW",
+    "gn:dem":1080,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12185167,
+    "gn:latitude":-13.89626,
+    "gn:longitude":33.12524,
+    "gn:modification_date":"2020-09-16",
+    "gn:name":"Mwandawala",
+    "gn:timezone":"Africa/Blantyre",
     "iso:country":"MW",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 890438057 (Mchinji), the record that holds the GeoNames id of the division GeoNames files this place under. No boundary of the repository contains the point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12185167: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12185167"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +71,7 @@
         }
     ],
     "wof:id":9895092258,
-    "wof:lastmodified":1795746149,
+    "wof:lastmodified":1795932931,
     "wof:name":"Mwandawala",
     "wof:parent_id":890438057,
     "wof:placetype":"locality",

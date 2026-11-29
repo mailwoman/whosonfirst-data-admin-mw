@@ -9,6 +9,19 @@
     "geom:bbox":"33.47028,-12.78866,33.47028,-12.78866",
     "geom:latitude":-12.78866,
     "geom:longitude":33.47028,
+    "gn:admin1_code":"C",
+    "gn:admin2_code":"09",
+    "gn:asciiname":"Chenjewazi",
+    "gn:country_code":"MW",
+    "gn:dem":1056,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12182916,
+    "gn:latitude":-12.78866,
+    "gn:longitude":33.47028,
+    "gn:modification_date":"2020-09-15",
+    "gn:name":"Chenjewazi",
+    "gn:timezone":"Africa/Blantyre",
     "iso:country":"MW",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 890438063 (Kasungu), the record that holds the GeoNames id of the division GeoNames files this place under. No boundary of the repository contains the point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12182916: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12182916"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +71,7 @@
         }
     ],
     "wof:id":9895091631,
-    "wof:lastmodified":1795746149,
+    "wof:lastmodified":1795932931,
     "wof:name":"Chenjewazi",
     "wof:parent_id":890438063,
     "wof:placetype":"locality",

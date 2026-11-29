@@ -9,6 +9,19 @@
     "geom:bbox":"33.15349,-13.77465,33.15349,-13.77465",
     "geom:latitude":-13.77465,
     "geom:longitude":33.15349,
+    "gn:admin1_code":"C",
+    "gn:admin2_code":"13",
+    "gn:asciiname":"Kamangirila",
+    "gn:country_code":"MW",
+    "gn:dem":1099,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12185190,
+    "gn:latitude":-13.77465,
+    "gn:longitude":33.15349,
+    "gn:modification_date":"2020-09-16",
+    "gn:name":"Kamangirila",
+    "gn:timezone":"Africa/Blantyre",
     "iso:country":"MW",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 890438057 (Mchinji), the record that holds the GeoNames id of the division GeoNames files this place under. No boundary of the repository contains the point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12185190: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12185190"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +71,7 @@
         }
     ],
     "wof:id":9895092281,
-    "wof:lastmodified":1795746149,
+    "wof:lastmodified":1795932931,
     "wof:name":"Kamangirila",
     "wof:parent_id":890438057,
     "wof:placetype":"locality",

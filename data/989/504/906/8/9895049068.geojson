@@ -9,6 +9,19 @@
     "geom:bbox":"33.88916,-9.72992,33.88916,-9.72992",
     "geom:latitude":-9.72992,
     "geom:longitude":33.88916,
+    "gn:admin1_code":"N",
+    "gn:admin2_code":"08",
+    "gn:asciiname":"Japi Gondwe",
+    "gn:country_code":"MW",
+    "gn:dem":487,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12170044,
+    "gn:latitude":-9.72992,
+    "gn:longitude":33.88916,
+    "gn:modification_date":"2020-06-14",
+    "gn:name":"Japi Gondwe",
+    "gn:timezone":"Africa/Blantyre",
     "iso:country":"MW",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 1108784757 (Karonga), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12170044: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12170044"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +71,7 @@
         }
     ],
     "wof:id":9895049068,
-    "wof:lastmodified":1795735047,
+    "wof:lastmodified":1795932931,
     "wof:name":"Japi Gondwe",
     "wof:parent_id":1108784757,
     "wof:placetype":"locality",

@@ -9,6 +9,19 @@
     "geom:bbox":"33.34381,-12.67669,33.34381,-12.67669",
     "geom:latitude":-12.67669,
     "geom:longitude":33.34381,
+    "gn:admin1_code":"C",
+    "gn:admin2_code":"09",
+    "gn:asciiname":"Mijere Gaga",
+    "gn:country_code":"MW",
+    "gn:dem":1148,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12189492,
+    "gn:latitude":-12.67669,
+    "gn:longitude":33.34381,
+    "gn:modification_date":"2020-10-17",
+    "gn:name":"Mijere Gaga",
+    "gn:timezone":"Africa/Blantyre",
     "iso:country":"MW",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 890438063 (Kasungu), the record that holds the GeoNames id of the division GeoNames files this place under. No boundary of the repository contains the point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12189492: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12189492"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +71,7 @@
         }
     ],
     "wof:id":9895092389,
-    "wof:lastmodified":1795746149,
+    "wof:lastmodified":1795932931,
     "wof:name":"Mijere Gaga",
     "wof:parent_id":890438063,
     "wof:placetype":"locality",

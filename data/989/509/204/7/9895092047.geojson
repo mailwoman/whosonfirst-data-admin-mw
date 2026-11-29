@@ -9,6 +9,19 @@
     "geom:bbox":"33.7637,-13.28138,33.7637,-13.28138",
     "geom:latitude":-13.28138,
     "geom:longitude":33.7637,
+    "gn:admin1_code":"C",
+    "gn:admin2_code":"20",
+    "gn:asciiname":"Chimbalu",
+    "gn:country_code":"MW",
+    "gn:dem":1179,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12183532,
+    "gn:latitude":-13.28138,
+    "gn:longitude":33.7637,
+    "gn:modification_date":"2020-09-15",
+    "gn:name":"Chimbalu",
+    "gn:timezone":"Africa/Blantyre",
     "iso:country":"MW",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 890430565 (Ntchisi), the record that holds the GeoNames id of the division GeoNames files this place under. No boundary of the repository contains the point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12183532: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12183532"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +71,7 @@
         }
     ],
     "wof:id":9895092047,
-    "wof:lastmodified":1795746149,
+    "wof:lastmodified":1795932931,
     "wof:name":"Chimbalu",
     "wof:parent_id":890430565,
     "wof:placetype":"locality",

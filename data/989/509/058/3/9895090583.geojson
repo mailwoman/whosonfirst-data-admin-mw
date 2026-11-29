@@ -9,6 +9,19 @@
     "geom:bbox":"33.74281,-10.94574,33.74281,-10.94574",
     "geom:latitude":-10.94574,
     "geom:longitude":33.74281,
+    "gn:admin1_code":"N",
+    "gn:admin2_code":"21",
+    "gn:asciiname":"Mkupa Gondwe",
+    "gn:country_code":"MW",
+    "gn:dem":1108,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12170651,
+    "gn:latitude":-10.94574,
+    "gn:longitude":33.74281,
+    "gn:modification_date":"2020-06-14",
+    "gn:name":"Mkupa Gondwe",
+    "gn:timezone":"Africa/Blantyre",
     "iso:country":"MW",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 890455827 (Rumphi), the record that holds the GeoNames id of the division GeoNames files this place under. No boundary of the repository contains the point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12170651: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12170651"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +71,7 @@
         }
     ],
     "wof:id":9895090583,
-    "wof:lastmodified":1795746149,
+    "wof:lastmodified":1795932931,
     "wof:name":"Mkupa Gondwe",
     "wof:parent_id":890455827,
     "wof:placetype":"locality",

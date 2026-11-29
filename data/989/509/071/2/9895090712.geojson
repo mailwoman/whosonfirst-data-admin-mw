@@ -9,6 +9,19 @@
     "geom:bbox":"33.82411,-11.02316,33.82411,-11.02316",
     "geom:latitude":-11.02316,
     "geom:longitude":33.82411,
+    "gn:admin1_code":"N",
+    "gn:admin2_code":"21",
+    "gn:asciiname":"Chikazinga",
+    "gn:country_code":"MW",
+    "gn:dem":1074,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12177560,
+    "gn:latitude":-11.02316,
+    "gn:longitude":33.82411,
+    "gn:modification_date":"2020-08-15",
+    "gn:name":"Chikazinga",
+    "gn:timezone":"Africa/Blantyre",
     "iso:country":"MW",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 890455827 (Rumphi), the record that holds the GeoNames id of the division GeoNames files this place under. No boundary of the repository contains the point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12177560: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12177560"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +71,7 @@
         }
     ],
     "wof:id":9895090712,
-    "wof:lastmodified":1795746149,
+    "wof:lastmodified":1795932931,
     "wof:name":"Chikazinga",
     "wof:parent_id":890455827,
     "wof:placetype":"locality",

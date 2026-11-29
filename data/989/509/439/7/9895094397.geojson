@@ -9,6 +9,19 @@
     "geom:bbox":"33.60996,-10.40548,33.60996,-10.40548",
     "geom:latitude":-10.40548,
     "geom:longitude":33.60996,
+    "gn:admin1_code":"N",
+    "gn:admin2_code":"04",
+    "gn:asciiname":"Kajaliro",
+    "gn:country_code":"MW",
+    "gn:dem":1396,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12170431,
+    "gn:latitude":-10.40548,
+    "gn:longitude":33.60996,
+    "gn:modification_date":"2020-06-14",
+    "gn:name":"Kajaliro",
+    "gn:timezone":"Africa/Blantyre",
     "iso:country":"MW",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 9895094110 (Chitipa), the record that holds the GeoNames id of the division GeoNames files this place under. No boundary of the repository contains the point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12170431: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12170431"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895094397,
-    "wof:lastmodified":1795799902,
+    "wof:lastmodified":1795932931,
     "wof:name":"Kajaliro",
     "wof:parent_id":9895094110,
     "wof:placetype":"locality",

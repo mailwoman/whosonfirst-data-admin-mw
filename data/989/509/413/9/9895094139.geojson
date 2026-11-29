@@ -9,6 +9,19 @@
     "geom:bbox":"33.32715,-9.56775,33.32715,-9.56775",
     "geom:latitude":-9.56775,
     "geom:longitude":33.32715,
+    "gn:admin1_code":"N",
+    "gn:admin2_code":"04",
+    "gn:asciiname":"Mwamusenga",
+    "gn:country_code":"MW",
+    "gn:dem":1345,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11775678,
+    "gn:latitude":-9.56775,
+    "gn:longitude":33.32715,
+    "gn:modification_date":"2017-11-10",
+    "gn:name":"Mwamusenga",
+    "gn:timezone":"Africa/Blantyre",
     "iso:country":"MW",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 9895094110 (Chitipa), the record that holds the GeoNames id of the division GeoNames files this place under. No boundary of the repository contains the point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11775678: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11775678"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895094139,
-    "wof:lastmodified":1795799902,
+    "wof:lastmodified":1795932931,
     "wof:name":"Mwamusenga",
     "wof:parent_id":9895094110,
     "wof:placetype":"locality",

@@ -9,6 +9,19 @@
     "geom:bbox":"34.18058,-10.68624,34.18058,-10.68624",
     "geom:latitude":-10.68624,
     "geom:longitude":34.18058,
+    "gn:admin1_code":"N",
+    "gn:admin2_code":"21",
+    "gn:asciiname":"Manombo Mhango",
+    "gn:country_code":"MW",
+    "gn:dem":496,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12182358,
+    "gn:latitude":-10.68624,
+    "gn:longitude":34.18058,
+    "gn:modification_date":"2020-09-15",
+    "gn:name":"Manombo Mhango",
+    "gn:timezone":"Africa/Blantyre",
     "iso:country":"MW",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 890455827 (Rumphi), the record that holds the GeoNames id of the division GeoNames files this place under. No boundary of the repository contains the point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12182358: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12182358"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +71,7 @@
         }
     ],
     "wof:id":9895091196,
-    "wof:lastmodified":1795746149,
+    "wof:lastmodified":1795932931,
     "wof:name":"Manombo Mhango",
     "wof:parent_id":890455827,
     "wof:placetype":"locality",
