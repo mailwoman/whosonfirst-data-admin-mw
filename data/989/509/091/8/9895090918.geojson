@@ -9,6 +9,19 @@
     "geom:bbox":"33.48153,-11.90172,33.48153,-11.90172",
     "geom:latitude":-11.90172,
     "geom:longitude":33.48153,
+    "gn:admin1_code":"N",
+    "gn:admin2_code":"15",
+    "gn:asciiname":"Moses Phiri",
+    "gn:country_code":"MW",
+    "gn:dem":1265,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12177844,
+    "gn:latitude":-11.90172,
+    "gn:longitude":33.48153,
+    "gn:modification_date":"2020-08-15",
+    "gn:name":"Moses Phiri",
+    "gn:timezone":"Africa/Blantyre",
     "iso:country":"MW",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 890438051 (Mzimba), the record that holds the GeoNames id of the division GeoNames files this place under. No boundary of the repository contains the point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12177844: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12177844"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +71,7 @@
         }
     ],
     "wof:id":9895090918,
-    "wof:lastmodified":1795746149,
+    "wof:lastmodified":1795932931,
     "wof:name":"Moses Phiri",
     "wof:parent_id":890438051,
     "wof:placetype":"locality",

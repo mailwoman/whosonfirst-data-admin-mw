@@ -9,6 +9,19 @@
     "geom:bbox":"33.74327,-13.17103,33.74327,-13.17103",
     "geom:latitude":-13.17103,
     "geom:longitude":33.74327,
+    "gn:admin1_code":"C",
+    "gn:admin2_code":"20",
+    "gn:asciiname":"Cholamakanda",
+    "gn:country_code":"MW",
+    "gn:dem":1055,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12183444,
+    "gn:latitude":-13.17103,
+    "gn:longitude":33.74327,
+    "gn:modification_date":"2020-09-15",
+    "gn:name":"Cholamakanda",
+    "gn:timezone":"Africa/Blantyre",
     "iso:country":"MW",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 890430565 (Ntchisi), the record that holds the GeoNames id of the division GeoNames files this place under. No boundary of the repository contains the point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12183444: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12183444"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +71,7 @@
         }
     ],
     "wof:id":9895091986,
-    "wof:lastmodified":1795746149,
+    "wof:lastmodified":1795932931,
     "wof:name":"Cholamakanda",
     "wof:parent_id":890430565,
     "wof:placetype":"locality",

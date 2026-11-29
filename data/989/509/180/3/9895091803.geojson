@@ -9,6 +9,19 @@
     "geom:bbox":"32.96519,-13.49396,32.96519,-13.49396",
     "geom:latitude":-13.49396,
     "geom:longitude":32.96519,
+    "gn:admin1_code":"C",
+    "gn:admin2_code":"13",
+    "gn:asciiname":"Zelesi",
+    "gn:country_code":"MW",
+    "gn:dem":1080,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12183134,
+    "gn:latitude":-13.49396,
+    "gn:longitude":32.96519,
+    "gn:modification_date":"2020-09-15",
+    "gn:name":"Zelesi",
+    "gn:timezone":"Africa/Blantyre",
     "iso:country":"MW",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 890438057 (Mchinji), the record that holds the GeoNames id of the division GeoNames files this place under. No boundary of the repository contains the point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12183134: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12183134"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +71,7 @@
         }
     ],
     "wof:id":9895091803,
-    "wof:lastmodified":1795746149,
+    "wof:lastmodified":1795932931,
     "wof:name":"Zelesi",
     "wof:parent_id":890438057,
     "wof:placetype":"locality",

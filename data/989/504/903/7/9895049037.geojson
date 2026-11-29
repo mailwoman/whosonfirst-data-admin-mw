@@ -9,6 +9,19 @@
     "geom:bbox":"33.67673,-9.65743,33.67673,-9.65743",
     "geom:latitude":-9.65743,
     "geom:longitude":33.67673,
+    "gn:admin1_code":"N",
+    "gn:admin2_code":"08",
+    "gn:asciiname":"Mwakaromba",
+    "gn:country_code":"MW",
+    "gn:dem":561,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12169993,
+    "gn:latitude":-9.65743,
+    "gn:longitude":33.67673,
+    "gn:modification_date":"2020-06-14",
+    "gn:name":"Mwakaromba",
+    "gn:timezone":"Africa/Blantyre",
     "iso:country":"MW",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 1108784757 (Karonga), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12169993: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12169993"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +71,7 @@
         }
     ],
     "wof:id":9895049037,
-    "wof:lastmodified":1795735047,
+    "wof:lastmodified":1795932931,
     "wof:name":"Mwakaromba",
     "wof:parent_id":1108784757,
     "wof:placetype":"locality",

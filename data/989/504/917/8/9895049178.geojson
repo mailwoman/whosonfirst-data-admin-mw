@@ -9,6 +9,19 @@
     "geom:bbox":"33.85994,-9.83631,33.85994,-9.83631",
     "geom:latitude":-9.83631,
     "geom:longitude":33.85994,
+    "gn:admin1_code":"N",
+    "gn:admin2_code":"08",
+    "gn:asciiname":"Kakoma",
+    "gn:country_code":"MW",
+    "gn:dem":495,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12170220,
+    "gn:latitude":-9.83631,
+    "gn:longitude":33.85994,
+    "gn:modification_date":"2020-06-14",
+    "gn:name":"Kakoma",
+    "gn:timezone":"Africa/Blantyre",
     "iso:country":"MW",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 1108784757 (Karonga), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12170220: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12170220"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +71,7 @@
         }
     ],
     "wof:id":9895049178,
-    "wof:lastmodified":1795735047,
+    "wof:lastmodified":1795932931,
     "wof:name":"Kakoma",
     "wof:parent_id":1108784757,
     "wof:placetype":"locality",

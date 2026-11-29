@@ -9,6 +9,19 @@
     "geom:bbox":"33.30637,-9.73737,33.30637,-9.73737",
     "geom:latitude":-9.73737,
     "geom:longitude":33.30637,
+    "gn:admin1_code":"N",
+    "gn:admin2_code":"04",
+    "gn:asciiname":"Chayiwera",
+    "gn:country_code":"MW",
+    "gn:dem":1242,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11775733,
+    "gn:latitude":-9.73737,
+    "gn:longitude":33.30637,
+    "gn:modification_date":"2017-11-10",
+    "gn:name":"Chayiwera",
+    "gn:timezone":"Africa/Blantyre",
     "iso:country":"MW",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 9895094110 (Chitipa), the record that holds the GeoNames id of the division GeoNames files this place under. No boundary of the repository contains the point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11775733: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11775733"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895094162,
-    "wof:lastmodified":1795799902,
+    "wof:lastmodified":1795932931,
     "wof:name":"Chayiwera",
     "wof:parent_id":9895094110,
     "wof:placetype":"locality",

@@ -9,6 +9,19 @@
     "geom:bbox":"33.92034,-9.90709,33.92034,-9.90709",
     "geom:latitude":-9.90709,
     "geom:longitude":33.92034,
+    "gn:admin1_code":"N",
+    "gn:admin2_code":"08",
+    "gn:asciiname":"Kayunga",
+    "gn:country_code":"MW",
+    "gn:dem":486,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12170157,
+    "gn:latitude":-9.90709,
+    "gn:longitude":33.92034,
+    "gn:modification_date":"2020-06-14",
+    "gn:name":"Kayunga",
+    "gn:timezone":"Africa/Blantyre",
     "iso:country":"MW",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 1108784757 (Karonga), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12170157: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12170157"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +71,7 @@
         }
     ],
     "wof:id":9895049125,
-    "wof:lastmodified":1795735047,
+    "wof:lastmodified":1795932931,
     "wof:name":"Kayunga",
     "wof:parent_id":1108784757,
     "wof:placetype":"locality",

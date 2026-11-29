@@ -9,7 +9,20 @@
     "geom:bbox":"33.68407,-14.01962,33.68407,-14.01962",
     "geom:latitude":-14.01962,
     "geom:longitude":33.68407,
+    "gn:admin1_code":"C",
+    "gn:admin2_code":"11",
+    "gn:asciiname":"Lilongwe District",
+    "gn:country_code":"MW",
+    "gn:dem":1106,
+    "gn:feature_class":"A",
+    "gn:feature_code":"ADM2",
+    "gn:geonameid":927964,
+    "gn:latitude":-14.01962,
+    "gn:longitude":33.68407,
+    "gn:modification_date":"2019-08-13",
+    "gn:name":"Lilongwe District",
     "gn:population":2600000,
+    "gn:timezone":"Africa/Blantyre",
     "iso:country":"MW",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"GeoNames division 927964 (Lilongwe District): a level 2 division under GeoNames division 931597 (Central Region).",
             "property":"wof:hierarchy",
+            "url":"https://www.geonames.org/927964"
+        },
+        {
+            "citation":"GeoNames row 927964: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
             "url":"https://www.geonames.org/927964"
         }
     ],
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895094112,
-    "wof:lastmodified":1795799859,
+    "wof:lastmodified":1795932931,
     "wof:name":"Lilongwe",
     "wof:parent_id":9895094109,
     "wof:placetype":"county",

@@ -9,6 +9,19 @@
     "geom:bbox":"33.28601,-11.44653,33.28601,-11.44653",
     "geom:latitude":-11.44653,
     "geom:longitude":33.28601,
+    "gn:admin1_code":"N",
+    "gn:admin2_code":"15",
+    "gn:asciiname":"Chikhozola Mjumila",
+    "gn:country_code":"MW",
+    "gn:dem":1169,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12177400,
+    "gn:latitude":-11.44653,
+    "gn:longitude":33.28601,
+    "gn:modification_date":"2020-08-15",
+    "gn:name":"Chikhozola Mjumila",
+    "gn:timezone":"Africa/Blantyre",
     "iso:country":"MW",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 890438051 (Mzimba), the record that holds the GeoNames id of the division GeoNames files this place under. No boundary of the repository contains the point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12177400: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12177400"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +71,7 @@
         }
     ],
     "wof:id":9895090631,
-    "wof:lastmodified":1795746149,
+    "wof:lastmodified":1795932931,
     "wof:name":"Chikhozola Mjumila",
     "wof:parent_id":890438051,
     "wof:placetype":"locality",

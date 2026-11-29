@@ -9,6 +9,19 @@
     "geom:bbox":"33.9581,-11.42697,33.9581,-11.42697",
     "geom:latitude":-11.42697,
     "geom:longitude":33.9581,
+    "gn:admin1_code":"N",
+    "gn:admin2_code":"15",
+    "gn:asciiname":"Wisikara Kaunda",
+    "gn:country_code":"MW",
+    "gn:dem":1257,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12177719,
+    "gn:latitude":-11.42697,
+    "gn:longitude":33.9581,
+    "gn:modification_date":"2020-08-15",
+    "gn:name":"Wisikara Kaunda",
+    "gn:timezone":"Africa/Blantyre",
     "iso:country":"MW",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 890438051 (Mzimba), the record that holds the GeoNames id of the division GeoNames files this place under. No boundary of the repository contains the point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12177719: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12177719"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +71,7 @@
         }
     ],
     "wof:id":9895090830,
-    "wof:lastmodified":1795746149,
+    "wof:lastmodified":1795932931,
     "wof:name":"Wisikara Kaunda",
     "wof:parent_id":890438051,
     "wof:placetype":"locality",

@@ -9,6 +9,19 @@
     "geom:bbox":"34.18105,-12.97028,34.18105,-12.97028",
     "geom:latitude":-12.97028,
     "geom:longitude":34.18105,
+    "gn:admin1_code":"C",
+    "gn:admin2_code":"18",
+    "gn:asciiname":"Mbewa Village",
+    "gn:country_code":"MW",
+    "gn:dem":543,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12253475,
+    "gn:latitude":-12.97028,
+    "gn:longitude":34.18105,
+    "gn:modification_date":"2021-06-28",
+    "gn:name":"Mbewa Village",
+    "gn:timezone":"Africa/Blantyre",
     "iso:country":"MW",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 890430569 (Nkhotakota), the record that holds the GeoNames id of the division GeoNames files this place under. No boundary of the repository contains the point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12253475: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12253475"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +71,7 @@
         }
     ],
     "wof:id":9895092390,
-    "wof:lastmodified":1795746149,
+    "wof:lastmodified":1795932931,
     "wof:name":"Mbewa Village",
     "wof:parent_id":890430569,
     "wof:placetype":"locality",

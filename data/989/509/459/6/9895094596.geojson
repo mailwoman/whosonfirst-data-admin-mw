@@ -9,6 +9,19 @@
     "geom:bbox":"33.39686,-13.81581,33.39686,-13.81581",
     "geom:latitude":-13.81581,
     "geom:longitude":33.39686,
+    "gn:admin1_code":"C",
+    "gn:admin2_code":"11",
+    "gn:asciiname":"Gulumba",
+    "gn:country_code":"MW",
+    "gn:dem":1114,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12185353,
+    "gn:latitude":-13.81581,
+    "gn:longitude":33.39686,
+    "gn:modification_date":"2020-09-16",
+    "gn:name":"Gulumba",
+    "gn:timezone":"Africa/Blantyre",
     "iso:country":"MW",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 9895094112 (Lilongwe), the record that holds the GeoNames id of the division GeoNames files this place under. No boundary of the repository contains the point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12185353: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12185353"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895094596,
-    "wof:lastmodified":1795799902,
+    "wof:lastmodified":1795932931,
     "wof:name":"Gulumba",
     "wof:parent_id":9895094112,
     "wof:placetype":"locality",

@@ -9,6 +9,19 @@
     "geom:bbox":"34.1567,-10.46796,34.1567,-10.46796",
     "geom:latitude":-10.46796,
     "geom:longitude":34.1567,
+    "gn:admin1_code":"N",
+    "gn:admin2_code":"08",
+    "gn:asciiname":"Thunduti",
+    "gn:country_code":"MW",
+    "gn:dem":520,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12182253,
+    "gn:latitude":-10.46796,
+    "gn:longitude":34.1567,
+    "gn:modification_date":"2020-09-15",
+    "gn:name":"Thunduti",
+    "gn:timezone":"Africa/Blantyre",
     "iso:country":"MW",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 1108784757 (Karonga), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12182253: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12182253"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +71,7 @@
         }
     ],
     "wof:id":9895049266,
-    "wof:lastmodified":1795735047,
+    "wof:lastmodified":1795932931,
     "wof:name":"Thunduti",
     "wof:parent_id":1108784757,
     "wof:placetype":"locality",

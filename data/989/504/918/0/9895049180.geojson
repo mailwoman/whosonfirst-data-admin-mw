@@ -9,6 +9,19 @@
     "geom:bbox":"33.77394,-9.94511,33.77394,-9.94511",
     "geom:latitude":-9.94511,
     "geom:longitude":33.77394,
+    "gn:admin1_code":"N",
+    "gn:admin2_code":"08",
+    "gn:asciiname":"Virauli",
+    "gn:country_code":"MW",
+    "gn:dem":550,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12170223,
+    "gn:latitude":-9.94511,
+    "gn:longitude":33.77394,
+    "gn:modification_date":"2020-06-14",
+    "gn:name":"Virauli",
+    "gn:timezone":"Africa/Blantyre",
     "iso:country":"MW",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 1108784757 (Karonga), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12170223: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12170223"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +71,7 @@
         }
     ],
     "wof:id":9895049180,
-    "wof:lastmodified":1795735047,
+    "wof:lastmodified":1795932931,
     "wof:name":"Virauli",
     "wof:parent_id":1108784757,
     "wof:placetype":"locality",

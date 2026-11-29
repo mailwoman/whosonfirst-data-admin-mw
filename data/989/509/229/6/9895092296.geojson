@@ -9,6 +9,19 @@
     "geom:bbox":"33.25263,-13.87959,33.25263,-13.87959",
     "geom:latitude":-13.87959,
     "geom:longitude":33.25263,
+    "gn:admin1_code":"C",
+    "gn:admin2_code":"13",
+    "gn:asciiname":"Saopa",
+    "gn:country_code":"MW",
+    "gn:dem":1091,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12185249,
+    "gn:latitude":-13.87959,
+    "gn:longitude":33.25263,
+    "gn:modification_date":"2020-09-16",
+    "gn:name":"Saopa",
+    "gn:timezone":"Africa/Blantyre",
     "iso:country":"MW",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 890438057 (Mchinji), the record that holds the GeoNames id of the division GeoNames files this place under. No boundary of the repository contains the point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12185249: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12185249"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +71,7 @@
         }
     ],
     "wof:id":9895092296,
-    "wof:lastmodified":1795746149,
+    "wof:lastmodified":1795932931,
     "wof:name":"Saopa",
     "wof:parent_id":890438057,
     "wof:placetype":"locality",

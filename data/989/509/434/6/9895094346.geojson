@@ -9,6 +9,19 @@
     "geom:bbox":"33.58225,-10.23716,33.58225,-10.23716",
     "geom:latitude":-10.23716,
     "geom:longitude":33.58225,
+    "gn:admin1_code":"N",
+    "gn:admin2_code":"04",
+    "gn:asciiname":"Mvumo Two",
+    "gn:country_code":"MW",
+    "gn:dem":1435,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12170305,
+    "gn:latitude":-10.23716,
+    "gn:longitude":33.58225,
+    "gn:modification_date":"2020-06-14",
+    "gn:name":"Mvumo Two",
+    "gn:timezone":"Africa/Blantyre",
     "iso:country":"MW",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 9895094110 (Chitipa), the record that holds the GeoNames id of the division GeoNames files this place under. No boundary of the repository contains the point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12170305: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12170305"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895094346,
-    "wof:lastmodified":1795799902,
+    "wof:lastmodified":1795932931,
     "wof:name":"Mvumo Two",
     "wof:parent_id":9895094110,
     "wof:placetype":"locality",

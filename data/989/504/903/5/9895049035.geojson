@@ -9,7 +9,20 @@
     "geom:bbox":"34.73333,-12.06667,34.73333,-12.06667",
     "geom:latitude":-12.06667,
     "geom:longitude":34.73333,
+    "gn:admin1_code":"N",
+    "gn:admin2_code":"27",
+    "gn:asciiname":"Likoma",
+    "gn:country_code":"MW",
+    "gn:dem":506,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPLA2",
+    "gn:geonameid":924944,
+    "gn:latitude":-12.06667,
+    "gn:longitude":34.73333,
+    "gn:modification_date":"2026-04-12",
+    "gn:name":"Likoma",
     "gn:population":7683,
+    "gn:timezone":"Africa/Blantyre",
     "iso:country":"MW",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"The hierarchy of WOF region 85675115 (Likoma), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 924944: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/924944"
         }
     ],
     "mz:is_current":1,
@@ -56,7 +74,7 @@
         }
     ],
     "wof:id":9895049035,
-    "wof:lastmodified":1795799859,
+    "wof:lastmodified":1795932931,
     "wof:name":"Likoma",
     "wof:parent_id":85675115,
     "wof:placetype":"locality",

@@ -9,6 +9,19 @@
     "geom:bbox":"33.46076,-12.74734,33.46076,-12.74734",
     "geom:latitude":-12.74734,
     "geom:longitude":33.46076,
+    "gn:admin1_code":"C",
+    "gn:admin2_code":"09",
+    "gn:asciiname":"Mndundu",
+    "gn:country_code":"MW",
+    "gn:dem":1099,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12182810,
+    "gn:latitude":-12.74734,
+    "gn:longitude":33.46076,
+    "gn:modification_date":"2020-09-15",
+    "gn:name":"Mndundu",
+    "gn:timezone":"Africa/Blantyre",
     "iso:country":"MW",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 890438063 (Kasungu), the record that holds the GeoNames id of the division GeoNames files this place under. No boundary of the repository contains the point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12182810: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12182810"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +71,7 @@
         }
     ],
     "wof:id":9895091548,
-    "wof:lastmodified":1795746149,
+    "wof:lastmodified":1795932931,
     "wof:name":"Mndundu",
     "wof:parent_id":890438063,
     "wof:placetype":"locality",

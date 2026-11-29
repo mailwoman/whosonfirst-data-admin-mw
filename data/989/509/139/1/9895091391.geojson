@@ -9,6 +9,19 @@
     "geom:bbox":"33.3914,-12.26609,33.3914,-12.26609",
     "geom:latitude":-12.26609,
     "geom:longitude":33.3914,
+    "gn:admin1_code":"N",
+    "gn:admin2_code":"15",
+    "gn:asciiname":"Malanga Mtonga",
+    "gn:country_code":"MW",
+    "gn:dem":1262,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12182613,
+    "gn:latitude":-12.26609,
+    "gn:longitude":33.3914,
+    "gn:modification_date":"2020-09-15",
+    "gn:name":"Malanga Mtonga",
+    "gn:timezone":"Africa/Blantyre",
     "iso:country":"MW",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 890438051 (Mzimba), the record that holds the GeoNames id of the division GeoNames files this place under. No boundary of the repository contains the point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12182613: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12182613"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +71,7 @@
         }
     ],
     "wof:id":9895091391,
-    "wof:lastmodified":1795746149,
+    "wof:lastmodified":1795932931,
     "wof:name":"Malanga Mtonga",
     "wof:parent_id":890438051,
     "wof:placetype":"locality",

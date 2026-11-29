@@ -9,6 +9,19 @@
     "geom:bbox":"33.8629,-13.12028,33.8629,-13.12028",
     "geom:latitude":-13.12028,
     "geom:longitude":33.8629,
+    "gn:admin1_code":"C",
+    "gn:admin2_code":"20",
+    "gn:asciiname":"Mkombe",
+    "gn:country_code":"MW",
+    "gn:dem":1003,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12183469,
+    "gn:latitude":-13.12028,
+    "gn:longitude":33.8629,
+    "gn:modification_date":"2020-09-15",
+    "gn:name":"Mkombe",
+    "gn:timezone":"Africa/Blantyre",
     "iso:country":"MW",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 890430565 (Ntchisi), the record that holds the GeoNames id of the division GeoNames files this place under. No boundary of the repository contains the point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12183469: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12183469"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +71,7 @@
         }
     ],
     "wof:id":9895092002,
-    "wof:lastmodified":1795746149,
+    "wof:lastmodified":1795932931,
     "wof:name":"Mkombe",
     "wof:parent_id":890430565,
     "wof:placetype":"locality",

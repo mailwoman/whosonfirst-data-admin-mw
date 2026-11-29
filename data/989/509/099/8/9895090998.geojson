@@ -9,6 +9,19 @@
     "geom:bbox":"33.52315,-11.55756,33.52315,-11.55756",
     "geom:latitude":-11.55756,
     "geom:longitude":33.52315,
+    "gn:admin1_code":"N",
+    "gn:admin2_code":"15",
+    "gn:asciiname":"Kambombo Kumwenda",
+    "gn:country_code":"MW",
+    "gn:dem":1278,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12177937,
+    "gn:latitude":-11.55756,
+    "gn:longitude":33.52315,
+    "gn:modification_date":"2020-08-15",
+    "gn:name":"Kambombo Kumwenda",
+    "gn:timezone":"Africa/Blantyre",
     "iso:country":"MW",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 890438051 (Mzimba), the record that holds the GeoNames id of the division GeoNames files this place under. No boundary of the repository contains the point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12177937: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12177937"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +71,7 @@
         }
     ],
     "wof:id":9895090998,
-    "wof:lastmodified":1795746149,
+    "wof:lastmodified":1795932931,
     "wof:name":"Kambombo Kumwenda",
     "wof:parent_id":890438051,
     "wof:placetype":"locality",

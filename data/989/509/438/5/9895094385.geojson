@@ -9,6 +9,19 @@
     "geom:bbox":"33.57,-10.2573,33.57,-10.2573",
     "geom:latitude":-10.2573,
     "geom:longitude":33.57,
+    "gn:admin1_code":"N",
+    "gn:admin2_code":"04",
+    "gn:asciiname":"Mwenevumo",
+    "gn:country_code":"MW",
+    "gn:dem":1484,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12170407,
+    "gn:latitude":-10.2573,
+    "gn:longitude":33.57,
+    "gn:modification_date":"2020-06-14",
+    "gn:name":"Mwenevumo",
+    "gn:timezone":"Africa/Blantyre",
     "iso:country":"MW",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 9895094110 (Chitipa), the record that holds the GeoNames id of the division GeoNames files this place under. No boundary of the repository contains the point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12170407: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12170407"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895094385,
-    "wof:lastmodified":1795799902,
+    "wof:lastmodified":1795932931,
     "wof:name":"Mwenevumo",
     "wof:parent_id":9895094110,
     "wof:placetype":"locality",

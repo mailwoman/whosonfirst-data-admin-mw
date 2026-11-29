@@ -9,6 +9,19 @@
     "geom:bbox":"33.44986,-12.27767,33.44986,-12.27767",
     "geom:latitude":-12.27767,
     "geom:longitude":33.44986,
+    "gn:admin1_code":"N",
+    "gn:admin2_code":"15",
+    "gn:asciiname":"Malayi Phiri",
+    "gn:country_code":"MW",
+    "gn:dem":1288,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12182610,
+    "gn:latitude":-12.27767,
+    "gn:longitude":33.44986,
+    "gn:modification_date":"2020-09-15",
+    "gn:name":"Malayi Phiri",
+    "gn:timezone":"Africa/Blantyre",
     "iso:country":"MW",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 890438051 (Mzimba), the record that holds the GeoNames id of the division GeoNames files this place under. No boundary of the repository contains the point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12182610: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12182610"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +71,7 @@
         }
     ],
     "wof:id":9895091389,
-    "wof:lastmodified":1795746149,
+    "wof:lastmodified":1795932931,
     "wof:name":"Malayi Phiri",
     "wof:parent_id":890438051,
     "wof:placetype":"locality",

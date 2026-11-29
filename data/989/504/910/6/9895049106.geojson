@@ -9,6 +9,19 @@
     "geom:bbox":"33.81827,-9.78346,33.81827,-9.78346",
     "geom:latitude":-9.78346,
     "geom:longitude":33.81827,
+    "gn:admin1_code":"N",
+    "gn:admin2_code":"08",
+    "gn:asciiname":"Mwenebungu",
+    "gn:country_code":"MW",
+    "gn:dem":517,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12170133,
+    "gn:latitude":-9.78346,
+    "gn:longitude":33.81827,
+    "gn:modification_date":"2020-06-14",
+    "gn:name":"Mwenebungu",
+    "gn:timezone":"Africa/Blantyre",
     "iso:country":"MW",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 1108784757 (Karonga), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12170133: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12170133"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +71,7 @@
         }
     ],
     "wof:id":9895049106,
-    "wof:lastmodified":1795735047,
+    "wof:lastmodified":1795932931,
     "wof:name":"Mwenebungu",
     "wof:parent_id":1108784757,
     "wof:placetype":"locality",

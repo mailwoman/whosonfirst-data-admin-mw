@@ -9,6 +9,19 @@
     "geom:bbox":"33.35036,-13.97916,33.35036,-13.97916",
     "geom:latitude":-13.97916,
     "geom:longitude":33.35036,
+    "gn:admin1_code":"C",
+    "gn:admin2_code":"11",
+    "gn:asciiname":"Namitondo",
+    "gn:country_code":"MW",
+    "gn:dem":1122,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12181884,
+    "gn:latitude":-13.97916,
+    "gn:longitude":33.35036,
+    "gn:modification_date":"2020-08-25",
+    "gn:name":"Namitondo",
+    "gn:timezone":"Africa/Blantyre",
     "iso:country":"MW",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 9895094112 (Lilongwe), the record that holds the GeoNames id of the division GeoNames files this place under. No boundary of the repository contains the point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12181884: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12181884"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895094422,
-    "wof:lastmodified":1795799902,
+    "wof:lastmodified":1795932931,
     "wof:name":"Namitondo",
     "wof:parent_id":9895094112,
     "wof:placetype":"locality",

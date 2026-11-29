@@ -9,6 +9,19 @@
     "geom:bbox":"33.76885,-13.10179,33.76885,-13.10179",
     "geom:latitude":-13.10179,
     "geom:longitude":33.76885,
+    "gn:admin1_code":"C",
+    "gn:admin2_code":"09",
+    "gn:asciiname":"Kalulu",
+    "gn:country_code":"MW",
+    "gn:dem":1067,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12183462,
+    "gn:latitude":-13.10179,
+    "gn:longitude":33.76885,
+    "gn:modification_date":"2020-09-15",
+    "gn:name":"Kalulu",
+    "gn:timezone":"Africa/Blantyre",
     "iso:country":"MW",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 890438063 (Kasungu), the record that holds the GeoNames id of the division GeoNames files this place under. No boundary of the repository contains the point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12183462: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12183462"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +71,7 @@
         }
     ],
     "wof:id":9895091998,
-    "wof:lastmodified":1795746149,
+    "wof:lastmodified":1795932931,
     "wof:name":"Kalulu",
     "wof:parent_id":890438063,
     "wof:placetype":"locality",

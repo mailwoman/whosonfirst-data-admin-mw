@@ -9,6 +9,19 @@
     "geom:bbox":"33.97046,-10.03507,33.97046,-10.03507",
     "geom:latitude":-10.03507,
     "geom:longitude":33.97046,
+    "gn:admin1_code":"N",
+    "gn:admin2_code":"08",
+    "gn:asciiname":"Mwaipungu",
+    "gn:country_code":"MW",
+    "gn:dem":483,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12170387,
+    "gn:latitude":-10.03507,
+    "gn:longitude":33.97046,
+    "gn:modification_date":"2020-06-14",
+    "gn:name":"Mwaipungu",
+    "gn:timezone":"Africa/Blantyre",
     "iso:country":"MW",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 1108784757 (Karonga), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12170387: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12170387"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +71,7 @@
         }
     ],
     "wof:id":9895049203,
-    "wof:lastmodified":1795735047,
+    "wof:lastmodified":1795932931,
     "wof:name":"Mwaipungu",
     "wof:parent_id":1108784757,
     "wof:placetype":"locality",

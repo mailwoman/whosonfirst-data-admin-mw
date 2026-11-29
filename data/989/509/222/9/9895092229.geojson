@@ -9,6 +9,19 @@
     "geom:bbox":"33.066,-13.80495,33.066,-13.80495",
     "geom:latitude":-13.80495,
     "geom:longitude":33.066,
+    "gn:admin1_code":"C",
+    "gn:admin2_code":"13",
+    "gn:asciiname":"Pakisoni",
+    "gn:country_code":"MW",
+    "gn:dem":1121,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12185134,
+    "gn:latitude":-13.80495,
+    "gn:longitude":33.066,
+    "gn:modification_date":"2020-09-16",
+    "gn:name":"Pakisoni",
+    "gn:timezone":"Africa/Blantyre",
     "iso:country":"MW",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 890438057 (Mchinji), the record that holds the GeoNames id of the division GeoNames files this place under. No boundary of the repository contains the point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12185134: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12185134"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +71,7 @@
         }
     ],
     "wof:id":9895092229,
-    "wof:lastmodified":1795746149,
+    "wof:lastmodified":1795932931,
     "wof:name":"Pakisoni",
     "wof:parent_id":890438057,
     "wof:placetype":"locality",

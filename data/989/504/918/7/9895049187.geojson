@@ -9,6 +9,19 @@
     "geom:bbox":"33.87323,-9.87443,33.87323,-9.87443",
     "geom:latitude":-9.87443,
     "geom:longitude":33.87323,
+    "gn:admin1_code":"N",
+    "gn:admin2_code":"08",
+    "gn:asciiname":"Kasoba",
+    "gn:country_code":"MW",
+    "gn:dem":501,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12170231,
+    "gn:latitude":-9.87443,
+    "gn:longitude":33.87323,
+    "gn:modification_date":"2020-06-14",
+    "gn:name":"Kasoba",
+    "gn:timezone":"Africa/Blantyre",
     "iso:country":"MW",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 1108784757 (Karonga), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12170231: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12170231"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +71,7 @@
         }
     ],
     "wof:id":9895049187,
-    "wof:lastmodified":1795735047,
+    "wof:lastmodified":1795932931,
     "wof:name":"Kasoba",
     "wof:parent_id":1108784757,
     "wof:placetype":"locality",

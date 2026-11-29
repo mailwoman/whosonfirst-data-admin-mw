@@ -9,6 +9,19 @@
     "geom:bbox":"34.30331,-11.71653,34.30331,-11.71653",
     "geom:latitude":-11.71653,
     "geom:longitude":34.30331,
+    "gn:admin1_code":"N",
+    "gn:admin2_code":"17",
+    "gn:asciiname":"Chibere",
+    "gn:country_code":"MW",
+    "gn:dem":483,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13448614,
+    "gn:latitude":-11.71653,
+    "gn:longitude":34.30331,
+    "gn:modification_date":"2025-07-19",
+    "gn:name":"Chibere",
+    "gn:timezone":"Africa/Blantyre",
     "iso:country":"MW",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 890438045 (Nkhata Bay), the record that holds the GeoNames id of the division GeoNames files this place under. No boundary of the repository contains the point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13448614: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13448614"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +71,7 @@
         }
     ],
     "wof:id":9895092403,
-    "wof:lastmodified":1795746149,
+    "wof:lastmodified":1795932931,
     "wof:name":"Chibere",
     "wof:parent_id":890438045,
     "wof:placetype":"locality",

@@ -9,6 +9,19 @@
     "geom:bbox":"33.68878,-10.96191,33.68878,-10.96191",
     "geom:latitude":-10.96191,
     "geom:longitude":33.68878,
+    "gn:admin1_code":"N",
+    "gn:admin2_code":"21",
+    "gn:asciiname":"Makupula Chirambo",
+    "gn:country_code":"MW",
+    "gn:dem":1150,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12170662,
+    "gn:latitude":-10.96191,
+    "gn:longitude":33.68878,
+    "gn:modification_date":"2020-06-14",
+    "gn:name":"Makupula Chirambo",
+    "gn:timezone":"Africa/Blantyre",
     "iso:country":"MW",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 890455827 (Rumphi), the record that holds the GeoNames id of the division GeoNames files this place under. No boundary of the repository contains the point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12170662: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12170662"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +71,7 @@
         }
     ],
     "wof:id":9895090593,
-    "wof:lastmodified":1795746149,
+    "wof:lastmodified":1795932931,
     "wof:name":"Makupula Chirambo",
     "wof:parent_id":890455827,
     "wof:placetype":"locality",

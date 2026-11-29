@@ -9,6 +9,19 @@
     "geom:bbox":"33.84952,-11.18836,33.84952,-11.18836",
     "geom:latitude":-11.18836,
     "geom:longitude":33.84952,
+    "gn:admin1_code":"N",
+    "gn:admin2_code":"15",
+    "gn:asciiname":"Mesheck Mzima",
+    "gn:country_code":"MW",
+    "gn:dem":1095,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12177545,
+    "gn:latitude":-11.18836,
+    "gn:longitude":33.84952,
+    "gn:modification_date":"2020-08-15",
+    "gn:name":"Mesheck Mzima",
+    "gn:timezone":"Africa/Blantyre",
     "iso:country":"MW",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 890438051 (Mzimba), the record that holds the GeoNames id of the division GeoNames files this place under. No boundary of the repository contains the point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12177545: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12177545"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +71,7 @@
         }
     ],
     "wof:id":9895090698,
-    "wof:lastmodified":1795746149,
+    "wof:lastmodified":1795932931,
     "wof:name":"Mesheck Mzima",
     "wof:parent_id":890438051,
     "wof:placetype":"locality",

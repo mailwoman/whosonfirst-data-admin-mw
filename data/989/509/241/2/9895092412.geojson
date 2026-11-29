@@ -9,6 +9,19 @@
     "geom:bbox":"33.921,-13.21982,33.921,-13.21982",
     "geom:latitude":-13.21982,
     "geom:longitude":33.921,
+    "gn:admin1_code":"C",
+    "gn:admin2_code":"20",
+    "gn:asciiname":"Kambale",
+    "gn:country_code":"MW",
+    "gn:dem":1199,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13448723,
+    "gn:latitude":-13.21982,
+    "gn:longitude":33.921,
+    "gn:modification_date":"2025-07-19",
+    "gn:name":"Kambale",
+    "gn:timezone":"Africa/Blantyre",
     "iso:country":"MW",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 890430565 (Ntchisi), the record that holds the GeoNames id of the division GeoNames files this place under. No boundary of the repository contains the point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13448723: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13448723"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +71,7 @@
         }
     ],
     "wof:id":9895092412,
-    "wof:lastmodified":1795746149,
+    "wof:lastmodified":1795932931,
     "wof:name":"Kambale",
     "wof:parent_id":890430565,
     "wof:placetype":"locality",
