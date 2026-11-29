@@ -9,7 +9,19 @@
     "geom:bbox":"34,-13.5,34,-13.5",
     "geom:latitude":-13.5,
     "geom:longitude":34.0,
+    "gn:admin1_code":"C",
+    "gn:asciiname":"Central Region",
+    "gn:country_code":"MW",
+    "gn:dem":1180,
+    "gn:feature_class":"A",
+    "gn:feature_code":"ADM1",
+    "gn:geonameid":931597,
+    "gn:latitude":-13.5,
+    "gn:longitude":34,
+    "gn:modification_date":"2026-04-16",
+    "gn:name":"Central Region",
     "gn:population":7523340,
+    "gn:timezone":"Africa/Blantyre",
     "iso:country":"MW",
     "mailwoman:sources":[
         {
@@ -30,6 +42,11 @@
         {
             "citation":"GeoNames division 931597 (Central Region): a level 1 division.",
             "property":"wof:hierarchy",
+            "url":"https://www.geonames.org/931597"
+        },
+        {
+            "citation":"GeoNames row 931597: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
             "url":"https://www.geonames.org/931597"
         }
     ],
@@ -59,7 +76,7 @@
         }
     ],
     "wof:id":9895094109,
-    "wof:lastmodified":1795799859,
+    "wof:lastmodified":1795932931,
     "wof:name":"Central",
     "wof:parent_id":85632383,
     "wof:placetype":"region",

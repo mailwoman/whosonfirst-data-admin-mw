@@ -9,7 +9,20 @@
     "geom:bbox":"34.93956,-15.64732,34.93956,-15.64732",
     "geom:latitude":-15.64732,
     "geom:longitude":34.93956,
+    "gn:admin1_code":"S",
+    "gn:admin2_code":"24",
+    "gn:asciiname":"Blantyre District",
+    "gn:country_code":"MW",
+    "gn:dem":688,
+    "gn:feature_class":"A",
+    "gn:feature_code":"ADM2",
+    "gn:geonameid":931754,
+    "gn:latitude":-15.64732,
+    "gn:longitude":34.93956,
+    "gn:modification_date":"2019-08-13",
+    "gn:name":"Blantyre District",
     "gn:population":1250000,
+    "gn:timezone":"Africa/Blantyre",
     "iso:country":"MW",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"GeoNames division 931754 (Blantyre District): a level 2 division under GeoNames division 923817 (Southern Region).",
             "property":"wof:hierarchy",
+            "url":"https://www.geonames.org/931754"
+        },
+        {
+            "citation":"GeoNames row 931754: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
             "url":"https://www.geonames.org/931754"
         }
     ],
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895094113,
-    "wof:lastmodified":1795799859,
+    "wof:lastmodified":1795932931,
     "wof:name":"Blantyre",
     "wof:parent_id":9895094107,
     "wof:placetype":"county",
